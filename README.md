@@ -16,7 +16,7 @@
 # Website
 https://github.kerryzhengai.com
 # Contact me
-@kerryzheng
+z1597006376@gmail.com
 # Bilibili-郑同学是我
 https://space.bilibili.com/364838313
 #  🙋 Hi bro, be friends with me!
