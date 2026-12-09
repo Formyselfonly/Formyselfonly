@@ -20,8 +20,7 @@ https://github.kerryzhengai.com
 # Bilibili-郑同学是我
 https://space.bilibili.com/364838313
 #  🙋 Hi bro, be friends with me!
-- 3 years+ experience AI Engineer!
-- A firm believer in AI and Web1+2 (Because they give everyone an equal opportunity)
+- 3 years+ experience AI Engineer and Full Stack!
 ## Here is my LinkedIn
 www.linkedin.com/in/shijie-zheng-8b230433b
 
